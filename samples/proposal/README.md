@@ -1,7 +1,7 @@
 # 课题研究样本库构建说明（`samples/proposal/`）
 
 > 本目录存放作者本人的课题申报书、任务书、结题报告与委托技术研究报告的功能位原文片段，供 Stage 2 按单元对照。
-> **开源初始状态仅包含脱敏合成范例**（`research-content.md`、`section-windows.md`、`revisions.md`）。当你导入自己的课题材料后，让 Agent 按本说明从你的原文中提取真实样本并替换范例。
+> **随附示例**（`research-content.md`、`section-windows.md`、`revisions.md`）。当你导入自己的课题材料后，让 Agent 按本说明从你的原文中提取真实样本并替换范例。
 
 ---
 

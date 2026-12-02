@@ -1,7 +1,7 @@
 # 论文样本库构建说明（`samples/paper/`）
 
 > 本目录存放作者本人的论文功能位原文片段、整节连读窗口与改稿对照，供 Stage 2 写作时“按单元听声音”。
-> **开源初始状态仅包含脱敏合成范例**（`abstract.md`、`section-windows.md`、`revisions.md`）。当你导入自己的论文后，让 Agent 按本说明从你的原文中提取真实样本并替换范例。
+> **随附示例**（`abstract.md`、`section-windows.md`、`revisions.md`）。当你导入自己的论文后，让 Agent 按本说明从你的原文中提取真实样本并替换范例。
 
 ---
 

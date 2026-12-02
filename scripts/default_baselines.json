@@ -1,5 +1,5 @@
 {
-  "description": "Precomputed anonymized numeric writing-style baselines for cold-start usage. Automatically overridden when user imports local corpus under maintenance/corpus/<genre>/.",
+  "description": "Precomputed numeric writing-style baselines for cold-start usage. Automatically overridden when user imports local corpus under maintenance/corpus/<genre>/.",
   "headings": {
     "a_de": 0.015,
     "a_yu": 0.1199
