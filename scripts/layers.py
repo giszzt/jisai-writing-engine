@@ -5,7 +5,7 @@
   1. 个人语料模式：当 maintenance/corpus/<genre>/ 存在用户语料时，从完整语料现算句级/全文基线，
      从段落边界可靠的语料与 samples/<genre>/ 现算段落级基线。
   2. 默认基线模式（冷启动）：当用户尚未导入个人语料时，自动加载 scripts/default_baselines.json
-     中的脱敏纯数值基线，开箱即用。
+     中的默认数值基线，开箱即用。
 
 单独运行可以看一篇稿子的剖面：
     python scripts/layers.py <稿件.md> --genre paper|proposal

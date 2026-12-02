@@ -3,7 +3,7 @@
   "generated_at": "2026-12-02",
   "package": {
     "name": "jisai-writing-engine",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "owner": "极思狂想",
     "maturity_tier": "governed",
     "lifecycle_stage": null,
@@ -70,6 +70,7 @@
     "reports": [
       "reports\\creation-handoff.md",
       "reports\\prior-art-research.md",
+      "reports\\skill-ir.json",
       "reports\\trigger-eval.json"
     ]
   },

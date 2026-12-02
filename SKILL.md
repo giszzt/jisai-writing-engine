@@ -66,6 +66,6 @@ samples/<genre>/             个人功能样本、整节连读与改稿对照（
 scripts/check_outline.py     Stage 1 提纲与标题树硬卡点
 scripts/scan.py              Stage 3 分层扫描（支持默认数值基线与个人语料双模式）
 scripts/seams.py             Stage 3 接缝、过渡词扎堆与小节收尾表
-scripts/default_baselines.json 脱敏纯数值默认基线（冷启动兜底）
+scripts/default_baselines.json 默认数值基线（冷启动兜底）
 maintenance/                 个人语料、标题库、反馈、变更与学习指南（写作不读）
 ```
